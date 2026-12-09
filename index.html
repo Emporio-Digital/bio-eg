@@ -148,6 +148,54 @@
             margin: 0 auto;
         }
 
+        .hero-photo {
+            position: absolute;
+            right: -20px;
+            bottom: 8px;
+            width: 260px;
+            max-height: 265px;
+            object-fit: contain;
+            object-position: bottom right;
+            z-index: -2;
+            pointer-events: none;
+            user-select: none;
+            -webkit-mask-image: linear-gradient(to bottom, #000 58%, rgba(0, 0, 0, 0.5) 82%, transparent 100%);
+            mask-image: linear-gradient(to bottom, #000 58%, rgba(0, 0, 0, 0.5) 82%, transparent 100%);
+        }
+
+        .hero-photo-shadow {
+            position: absolute;
+            right: -24px;
+            bottom: 0;
+            width: 290px;
+            height: 135px;
+            z-index: -1;
+            pointer-events: none;
+            background: linear-gradient(
+                to top,
+                rgba(5, 10, 20, 0.98) 28%,
+                rgba(5, 10, 20, 0.78) 56%,
+                rgba(5, 10, 20, 0.28) 82%,
+                transparent 100%
+            );
+            -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 22%);
+            mask-image: linear-gradient(to right, transparent 0%, #000 22%);
+        }
+
+        @media (max-width: 420px) {
+            .hero-photo {
+                width: 182px;
+                max-height: 195px;
+                right: -18px;
+                bottom: 14px;
+            }
+            .hero-photo-shadow {
+                width: 215px;
+                height: 115px;
+                right: -20px;
+            }
+        }
+
         .hero-eyebrow {
             display: inline-flex;
             align-items: center;
@@ -832,6 +880,9 @@
         <div class="hero-bg"></div>
 
         <div class="hero-inner anim">
+            <img src="socios.png" alt="EG Empório Digital" class="hero-photo">
+             <div class="hero-photo-shadow"></div>
+            
             <div class="hero-eyebrow">
                 <span class="eyebrow-dot"></span>
                 Links Oficiais
